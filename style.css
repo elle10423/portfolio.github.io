@@ -6,9 +6,9 @@
 
 :root {
   /* Surfaces */
-  --bg:        #0f172a;
-  --bg-2:      #1e293b;
-  --bg-3:      #334155;
+  --bg:        #cbd4e9;
+  --bg-2:      #d4d9e2;
+  --bg-3:      #eef0f3;
   --line: rgba(34, 211, 238, 0.16);
   --line-2: rgba(34, 211, 238, 0.28);
 
